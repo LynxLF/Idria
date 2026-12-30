@@ -1,0 +1,5 @@
+extends: default
+configuration:
+  pageTitle: "Idria"
+  locale: de-DE
+  baseUrl: idria-lynxlf.pages.dev
