@@ -1,0 +1,96 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1798659612841,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1798659612841,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1798659612841,
+              "path": "Pantheon/Das Pantheon von Idria.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Avandra.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Die Königin der Raben.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Avandra.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Bahamut.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Corellon.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Erathis.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Ioun.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Kord.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Melora.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Moradin.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Pelor.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "file",
+              "ctime": 1798659719128,
+              "path": "Pantheon/Raei.md",
+              "subpath": "#^-"
+            }
+          ],
+          "title": "\\\\Pantheon"
+        }
+      ],
+      "title": "sortspec"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "main": {
+    "id": "4981915eea6ebd4a",
+    "type": "split",
+    "children": [
+      {
+        "id": "9430db5f0467d331",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3af2e5c2ec0dab8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Geschichte Idrias/Die Reise.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Die Reise"
+            }
+          },
+          {
+            "id": "21a5a2692992b893",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Geschichte Idrias/Die Heimat.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Die Heimat"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cec6c989c8ab7468",
+    "type": "split",
+    "children": [
+      {
+        "id": "0de57c42d9f4f837",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "67be5850797fa9a1",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "pinned": true,
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "662a6dee33052c56",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "pinned": true,
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "89f96cd346399c5f",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "pinned": true,
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "cb48c51cee441483",
+    "type": "split",
+    "children": [
+      {
+        "id": "ffc0dea6350cc1ed",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "99a16b19de5779da",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rückverweise"
+            }
+          },
+          {
+            "id": "bfbc7d444c74c2ca",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Ausgehende Links"
+            }
+          },
+          {
+            "id": "719232957705faaa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "184db65f9434f286",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Alle Eigenschaften"
+            }
+          },
+          {
+            "id": "a45c13bfb4e5ecee",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Gliederung"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "custom-sort:Toggle custom sorting": false
+    }
+  },
+  "active": "21a5a2692992b893",
+  "lastOpenFiles": [
+    "aurelion8k.png",
+    "Geschichte Idrias/Die Reise.md",
+    "Geschichte Idrias/Die Heimat.md",
+    "Idria Karte.md",
+    "Reiche und Gebiete/Brevald/Außenbeziehungen.md",
+    "Reiche und Gebiete/Die Sengenden Weiten/Die Sengenden Weiten.md",
+    "Reiche und Gebiete/Brevald/Brevald.md",
+    "Reiche und Gebiete/Karnheim/Karnheim.md",
+    "Reiche und Gebiete/Insula Arcanorum/Insula Arcanorum.md",
+    "Reiche und Gebiete/Velkyn’Zharr/Velkyn’Zharr.md",
+    "Reiche und Gebiete/Solcaron/Solcaron.md",
+    "Reiche und Gebiete/Hammersmark/Hammersmark.md",
+    "Reiche und Gebiete/Brevald/Städte und Siedlungen/Haand.md",
+    "Pantheon/Das Pantheon von Idria.md",
+    "Reiche und Gebiete/Brevald/Untitled.md",
+    "Karnheim.md",
+    "Geschichte Idrias/Die alte Welt.md",
+    "Pantheon/Avandra.md",
+    "Reiche und Gebiete/Hammersmark/Geografie und Bevölkerung.md",
+    "Reiche und Gebiete/Karnheim/Außenbeziehungen.md",
+    "Reiche und Gebiete/Karnheim/Gesellschaft und Kultur.md",
+    "Reiche und Gebiete/Karnheim/Städte und Siedlungen/Karnheim-Stadt.md",
+    "Reiche und Gebiete/Karnheim/Politik und Verwaltung.md",
+    "Reiche und Gebiete/Brevald/Wirtschaft und Resourcen.md",
+    "Reiche und Gebiete/Karnheim/Geografie und Bevölkerung.md",
+    "Reiche und Gebiete/Brevald/Gesellschaft und Kultur.md",
+    "Pantheon",
+    "Reiche und Gebiete/Insula Arcanorum",
+    "Reiche und Gebiete/Die Sengenden Weiten/Städte und Siedlungen",
+    "Reiche und Gebiete/Die Sengenden Weiten",
+    "Reiche und Gebiete/Velkyn’Zharr/Städte und Siedlungen",
+    "Reiche und Gebiete/Velkyn’Zharr",
+    "Reiche und Gebiete/Solcaron/Städte und Siedlungen",
+    "Reiche und Gebiete/Solcaron",
+    "Reiche und Gebiete/Hammersmark/Städte und Siedlungen",
+    "Reiche und Gebiete/Hammersmark"
+  ]
+}
